@@ -1,4 +1,6 @@
-**未世之乐 Wiki**
+**未世之乐 / Farmer's Future Delight**
+
+**简体中文**
 
 - [首页](Home)
 - [指令总览](指令总览)
@@ -7,4 +9,13 @@
 - [生成自定义去皮木](生成自定义去皮木)
 - [迁移旧存档中的液体](迁移旧存档中的液体)
 
-适用版本：**1.4.0**
+**English**
+
+- [Home](Home-EN)
+- [Command Overview](Commands)
+- [Locate Biomes](Locate-Biomes)
+- [Custom Raw Ores](Custom-Raw-Ores)
+- [Custom Stripped Wood](Custom-Stripped-Wood)
+- [Fluidlogged API Migration](Fluidlogged-API-Migration)
+
+**1.4.0 · Minecraft 1.12.2**

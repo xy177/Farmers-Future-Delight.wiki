@@ -1,5 +1,7 @@
 # 未世之乐 · 指令指南
 
+简体中文 | [English](Home-EN)
+
 欢迎来到 **Farmer's Future Delight（未世之乐）** Wiki。
 
 这里介绍模组添加的指令，帮助玩家寻找群系、为整合包生成自定义内容，以及处理移除 Fluidlogged API 后留下的液体数据。
@@ -28,4 +30,4 @@
 
 本指南覆盖 1.4.0 实际注册的四个新增指令，不把原版 `/give`、`/tp`、`/locate` 等指令算作本模组新增内容。
 
-文档依据项目公开的 [1.4.0 源码](https://github.com/xy177/Farmers-Future-Delight/tree/09ba65cc786152c00dab2003ed0f646cb32a6de6)。旧版本的指令或参数可能不同。
+旧版本的指令或参数可能不同。
