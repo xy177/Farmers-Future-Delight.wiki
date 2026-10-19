@@ -8,6 +8,7 @@
 - [生成自定义粗矿](生成自定义粗矿)
 - [生成自定义去皮木](生成自定义去皮木)
 - [迁移旧存档中的液体](迁移旧存档中的液体)
+- [含水系统与开发者接入](含水系统与开发者接入)
 
 **English**
 
@@ -17,5 +18,6 @@
 - [Custom Raw Ores](Custom-Raw-Ores)
 - [Custom Stripped Wood](Custom-Stripped-Wood)
 - [Fluidlogged API Migration](Fluidlogged-API-Migration)
+- [Waterlogging API and Integration](Waterlogging-API)
 
-**1.4.0 · Minecraft 1.12.2**
+**Minecraft 1.12.2**

@@ -1,12 +1,12 @@
-# Farmer's Future Delight · Command Guide
+# Farmer's Future Delight · User and Developer Guide
 
 [简体中文](Home) | English
 
 Welcome to the **Farmer's Future Delight** Wiki.
 
-This guide covers the mod's commands: finding biomes, generating custom content for modpacks, and handling stored fluids after removing Fluidlogged API.
+This Wiki covers commands, custom content, and world migration, alongside waterlogging API integration for mod developers.
 
-**For version 1.4.0 (Update Aquatic), Minecraft Java Edition 1.12.2.**
+**Minecraft Java Edition 1.12.2. The waterlogging API page covers version 1.4.7; see individual pages for their supported versions.**
 
 ## What would you like to do?
 
@@ -17,6 +17,7 @@ This guide covers the mod's commands: finding biomes, generating custom content 
 | Add raw-ore variants for other mods' ores | [Custom Raw Ores](Custom-Raw-Ores) |
 | Add stripped variants for other mods' wood | [Custom Stripped Wood](Custom-Stripped-Wood) |
 | Decide whether to keep fluids inside blocks after removing Fluidlogged API | [Fluidlogged API Migration](Fluidlogged-API-Migration) |
+| Configure additional fluidloggable blocks or integrate your mod with waterlogging | [Waterlogging API and Integration](Waterlogging-API) |
 
 ## Before you start
 
@@ -25,9 +26,5 @@ This guide covers the mod's commands: finding biomes, generating custom content 
 - Back up your world and configuration before changing custom content or migrating an existing world.
 - The generation commands scan content registered by your installed mods, not ores or trees placed in the world.
 - Generating JSON files does not immediately add items. Review the files and restart as described on each command's page.
-
-## Scope
-
-This guide covers the four new commands registered by version 1.4.0. Vanilla commands such as `/give`, `/tp`, and `/locate` are not counted as commands added by this mod.
 
 Commands and arguments may differ in older versions.
