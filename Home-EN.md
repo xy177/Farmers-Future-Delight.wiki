@@ -18,6 +18,8 @@ This Wiki covers commands, custom content, and world migration, alongside waterl
 | Add stripped variants for other mods' wood | [Custom Stripped Wood](Custom-Stripped-Wood) |
 | Decide whether to keep fluids inside blocks after removing Fluidlogged API | [Fluidlogged API Migration](Fluidlogged-API-Migration) |
 | Configure additional fluidloggable blocks or integrate your mod with waterlogging | [Waterlogging API and Integration](Waterlogging-API) |
+| Use CraftTweaker to configure workstations, composting, and raids | [CraftTweaker](CraftTweaker-EN) |
+| Register and control raid-like events from Java | [Raid Event Java API](Raid-Event-Java-API) |
 
 ## Before you start
 
