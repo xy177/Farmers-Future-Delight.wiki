@@ -209,16 +209,6 @@ Campfire.removeRecipe(<minecraft:potato>);
 
 脚本若带有 `#modloaded futuremc`，CraftTweaker 会在未安装 FutureMC 时跳过整个文件。移植这类脚本时，将该行改为 `#modloaded farmers_future_delight`，或移除该加载条件。
 
-安装 FutureMC 时，`mods.futuremc.*` 和 `<futuremc:...>` 由 FutureMC 自己处理；要修改 FFD 配方，使用 `mods.farmersfuturedelight.*`。
-
-### FutureMC 物品引用
-
-FutureMC 缺席时，以下 `<futuremc:路径>` 可解析到当前有效的对应物品（包括 FFD 的避让结果），支持 `:元数据`、`:*` 及 `<item:futuremc:路径>`：
-
-`sweet_berries`, `honey_bottle`, `honeycomb`, `honey_block`, `honeycomb_block`, `bee_nest`, `beehive`, `bamboo`, `scaffolding`, `suspicious_stew`, `crossbow`, `trident`, `nautilus_shell`, `cod_bucket`, `salmon_bucket`, `pufferfish_bucket`, `tropical_fish_bucket`, `smoker`, `blast_furnace`, `campfire`, `stonecutter`, `smithing_table`, `composter`, `grindstone`, `loom`, `cartography_table`, `fletching_table`, `lectern`, `barrel`, `bell`, `lantern`, `blue_ice`, `cornflower`, `lily_of_the_valley`, `wither_rose`, `netherite_ingot`, `netherite_scrap`, `ancient_debris`, `netherite_sword`, `netherite_shovel`, `netherite_pickaxe`, `netherite_axe`, `netherite_hoe`, `netherite_helmet`, `netherite_chestplate`, `netherite_leggings`, `netherite_boots`.
-
-这是一组配方脚本兼容入口。其他 FutureMC API、合并元数据物品（例如 `dyes`、`banner_pattern`）及此表之外的注册名，需要改用实际提供该内容的模组接口或物品 ID。
-
 ## 加载顺序与示例文件
 
 工作方块依次应用默认配方、Java API 注册、JSON 配置，最后按脚本执行顺序应用 CraftTweaker 操作。后添加的匹配配方优先。

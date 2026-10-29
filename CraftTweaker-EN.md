@@ -209,16 +209,6 @@ Campfire.removeRecipe(<minecraft:potato>);
 
 A script containing `#modloaded futuremc` is skipped by CraftTweaker while FutureMC is absent. When migrating such scripts, change the line to `#modloaded farmers_future_delight`, or remove the loading condition.
 
-With FutureMC installed, `mods.futuremc.*` and `<futuremc:...>` are handled by FutureMC itself. Use `mods.farmersfuturedelight.*` to edit FFD recipes.
-
-### FutureMC item references
-
-While FutureMC is absent, the following `<futuremc:path>` references resolve to the effective corresponding item, including FFD's configured content substitutions. Metadata (`:number`), wildcard metadata (`:*`), and `<item:futuremc:path>` are supported:
-
-`sweet_berries`, `honey_bottle`, `honeycomb`, `honey_block`, `honeycomb_block`, `bee_nest`, `beehive`, `bamboo`, `scaffolding`, `suspicious_stew`, `crossbow`, `trident`, `nautilus_shell`, `cod_bucket`, `salmon_bucket`, `pufferfish_bucket`, `tropical_fish_bucket`, `smoker`, `blast_furnace`, `campfire`, `stonecutter`, `smithing_table`, `composter`, `grindstone`, `loom`, `cartography_table`, `fletching_table`, `lectern`, `barrel`, `bell`, `lantern`, `blue_ice`, `cornflower`, `lily_of_the_valley`, `wither_rose`, `netherite_ingot`, `netherite_scrap`, `ancient_debris`, `netherite_sword`, `netherite_shovel`, `netherite_pickaxe`, `netherite_axe`, `netherite_hoe`, `netherite_helmet`, `netherite_chestplate`, `netherite_leggings`, `netherite_boots`.
-
-These entry points cover recipe script compatibility. Other FutureMC APIs, combined metadata items such as `dyes` and `banner_pattern`, and IDs outside this list require the API or item ID of the mod actually providing that content.
-
 ## Loading order and example files
 
 Workstations apply defaults, Java API registrations, JSON configuration, and finally CraftTweaker operations in script execution order. Later matching recipes take priority.
