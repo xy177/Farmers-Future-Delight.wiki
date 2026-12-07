@@ -63,6 +63,8 @@ SmithingTable.addRecipe(null, <minecraft:iron_shovel>, null, <minecraft:diamond_
 SmithingTable.removeRecipe(null, <minecraft:iron_shovel>, null);
 ```
 
+See [Custom Armor Trims](Custom-Armor-Trims) for the JSON and scripting examples for trim patterns and materials.
+
 ### Grindstone
 
 ```zenscript

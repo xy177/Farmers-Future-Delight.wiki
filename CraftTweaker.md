@@ -63,6 +63,8 @@ SmithingTable.addRecipe(null, <minecraft:iron_shovel>, null, <minecraft:diamond_
 SmithingTable.removeRecipe(null, <minecraft:iron_shovel>, null);
 ```
 
+纹饰图案和材料的 JSON 与脚本用法见[自定义盔甲纹饰](自定义盔甲纹饰)。
+
 ### 砂轮
 
 ```zenscript

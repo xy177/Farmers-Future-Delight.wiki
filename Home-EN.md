@@ -19,6 +19,8 @@ This Wiki covers commands, custom content, and world migration, alongside waterl
 | Decide whether to keep fluids inside blocks after removing Fluidlogged API | [Fluidlogged API Migration](Fluidlogged-API-Migration) |
 | Configure additional fluidloggable blocks or integrate your mod with waterlogging | [Waterlogging API and Integration](Waterlogging-API) |
 | Use CraftTweaker to configure workstations, composting, and raids | [CraftTweaker](CraftTweaker-EN) |
+| Create armor trim patterns and materials | [Custom Armor Trims](Custom-Armor-Trims) |
+| Edit archaeology loot or create suspicious blocks with custom loot | [Archaeology Loot](Archaeology-Loot) |
 | Register and control raid-like events from Java | [Raid Event Java API](Raid-Event-Java-API) |
 
 ## Before you start

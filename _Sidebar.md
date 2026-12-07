@@ -10,6 +10,8 @@
 - [迁移旧存档中的液体](迁移旧存档中的液体)
 - [含水系统与开发者接入](含水系统与开发者接入)
 - [CraftTweaker](CraftTweaker)
+- [自定义盔甲纹饰](自定义盔甲纹饰)
+- [考古战利品](考古战利品)
 - [袭击事件 Java API](袭击事件-Java-API)
 
 **English**
@@ -22,6 +24,8 @@
 - [Fluidlogged API Migration](Fluidlogged-API-Migration)
 - [Waterlogging API and Integration](Waterlogging-API)
 - [CraftTweaker](CraftTweaker-EN)
+- [Custom Armor Trims](Custom-Armor-Trims)
+- [Archaeology Loot](Archaeology-Loot)
 - [Raid Event Java API](Raid-Event-Java-API)
 
 **Minecraft 1.12.2**
